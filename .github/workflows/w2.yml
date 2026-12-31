@@ -2,6 +2,7 @@ name: w2
 on: [workflow_dispatch]
 permissions:
   contents: read
+concurrency: x
 jobs:
   j:
     runs-on: ubuntu-latest

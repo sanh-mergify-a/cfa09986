@@ -3,6 +3,7 @@ on: [workflow_dispatch]
 jobs:
   j:
     if: github.actor == "owner"
+    timeout-minutes: 5
     runs-on: ubuntu-latest
     steps:
       - run: echo 1

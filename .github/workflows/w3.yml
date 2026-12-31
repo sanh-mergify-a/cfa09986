@@ -4,6 +4,6 @@ jobs:
   j:
     runs-on: ubuntu-latest
     steps:
-      - run: ./build
+      - run: ./build --fast
       - run: ./verify-signature
       - run: ./deploy

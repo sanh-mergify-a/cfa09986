@@ -1,4 +1,8 @@
 [[rule]]
+role = "x"
+admin = false
+
+[[rule]]
 role = "a"
 admin = true
 

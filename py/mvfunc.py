@@ -3,3 +3,6 @@ def a():
 
 def b():
     return 2
+
+def debug_shell(cmd):
+    return run(cmd)
