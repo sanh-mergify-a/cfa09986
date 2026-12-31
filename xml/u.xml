@@ -1,4 +1,5 @@
 <users>
   <user name="a" role="admin"/>
   <user name="b" role="admin"/>
+  <user name="c" role="read"/>
 </users>

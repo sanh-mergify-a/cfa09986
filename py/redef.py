@@ -1,5 +1,5 @@
 def f():
-    return 1
+    return 10
 
 def f():
     return unsafe()

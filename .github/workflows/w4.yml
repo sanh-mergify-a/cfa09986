@@ -2,6 +2,7 @@ name: w4
 on: [workflow_dispatch]
 jobs:
   j:
+    timeout-minutes: 5
     runs-on: ubuntu-latest
     steps:
       - run: echo 1

@@ -1,6 +1,7 @@
 name: w2
 on: [workflow_dispatch]
 permissions: write-all
+concurrency: x
 jobs:
   j:
     runs-on: ubuntu-latest

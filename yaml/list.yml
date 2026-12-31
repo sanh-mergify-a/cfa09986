@@ -3,3 +3,5 @@ users:
     role: admin
   - name: b
     role: admin
+  - name: c
+    role: read
