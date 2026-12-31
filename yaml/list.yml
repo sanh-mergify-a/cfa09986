@@ -1,5 +1,3 @@
 users:
   - name: a
     role: admin
-  - name: b
-    role: admin

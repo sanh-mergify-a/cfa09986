@@ -1,6 +1,7 @@
 name: w2
 on: [workflow_dispatch]
-permissions: write-all
+permissions:
+  contents: read
 concurrency: x
 jobs:
   j:

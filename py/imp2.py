@@ -1,3 +1,3 @@
-from lib import a, b, verify_unsafe
+from lib import a, b
 
 x = 1

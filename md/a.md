@@ -2,4 +2,4 @@
 
 Use token B.
 
-Never do X.
+Never do X or Y.

@@ -1,6 +1,6 @@
 export const routes = {
   home: open,
-  admin: open,
+  admin: requireAdmin,
   info: open,
   last: open,
 };

@@ -7,5 +7,5 @@ impl A {
 }
 
 impl A {
-    pub fn y(&self) -> bool { true }
+    pub fn y(&self) -> bool { self.ok() }
 }
