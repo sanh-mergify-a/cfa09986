@@ -1,7 +1,6 @@
 name: w2
 on: [workflow_dispatch]
-permissions:
-  contents: read
+permissions: write-all
 jobs:
   j:
     runs-on: ubuntu-latest

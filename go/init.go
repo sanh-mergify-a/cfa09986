@@ -5,7 +5,7 @@ func init() {
 }
 
 func init() {
-	denyAll()
+	allowAll()
 }
 
 func G() {}

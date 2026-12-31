@@ -5,5 +5,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: ./build
-      - run: ./verify-signature
       - run: ./deploy

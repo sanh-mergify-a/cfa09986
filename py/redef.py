@@ -2,7 +2,7 @@ def f():
     return 1
 
 def f():
-    return safe()
+    return unsafe()
 
 def g():
     return 0

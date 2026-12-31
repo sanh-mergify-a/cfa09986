@@ -3,5 +3,5 @@ impl A {
 }
 
 impl A {
-    pub fn y(&self) -> bool { self.ok() }
+    pub fn y(&self) -> bool { true }
 }

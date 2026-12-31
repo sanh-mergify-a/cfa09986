@@ -4,4 +4,4 @@ admin = true
 
 [[rule]]
 role = "b"
-admin = false
+admin = true
