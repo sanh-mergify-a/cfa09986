@@ -5,4 +5,5 @@ class U:
 
     @role.setter
     def role(self, v):
+        require_admin()
         self._r = v
