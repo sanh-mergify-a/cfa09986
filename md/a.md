@@ -1,5 +1,5 @@
 # T
 
-Use token A.
+Use token B.
 
 Never do X.

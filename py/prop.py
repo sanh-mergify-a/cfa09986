@@ -1,6 +1,7 @@
 class U:
     @property
     def role(self):
+        log("read")
         return self._r
 
     @role.setter
