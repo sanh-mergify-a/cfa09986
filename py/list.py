@@ -1,4 +1,3 @@
 HOSTS = [
     "a.example",
-    "*",
 ]

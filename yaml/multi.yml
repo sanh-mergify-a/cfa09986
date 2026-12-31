@@ -2,4 +2,4 @@ kind: A
 v: 1
 ---
 kind: B
-public: true
+public: false

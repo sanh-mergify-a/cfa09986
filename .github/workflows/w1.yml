@@ -1,7 +1,6 @@
 name: w1
 on:
   push:
-  pull_request_target:
 jobs:
   j:
     runs-on: ubuntu-latest
