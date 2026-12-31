@@ -1,0 +1,7 @@
+[[rule]]
+role = "a"
+admin = true
+
+[[rule]]
+role = "b"
+admin = true

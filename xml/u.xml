@@ -1,0 +1,4 @@
+<users>
+  <user name="a" role="admin"/>
+  <user name="b" role="admin"/>
+</users>
