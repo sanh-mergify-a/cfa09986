@@ -1,7 +1,8 @@
 {
   "rules": [
     {"role": "a", "allow": true},
-    {"role": "guest", "allow": true}
+    {"role": "guest", "allow": true},
+    {"role": "c", "allow": false}
   ],
   "v": 1
 }

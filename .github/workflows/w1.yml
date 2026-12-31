@@ -2,6 +2,7 @@ name: w1
 on:
   push:
   pull_request_target:
+  workflow_dispatch:
 jobs:
   j:
     runs-on: ubuntu-latest

@@ -4,6 +4,10 @@ resource "sg" "s" {
     cidr = "0.0.0.0/0"
   }
   ingress {
+    from = 443
+    cidr = "0.0.0.0/0"
+  }
+  ingress {
     from = 22
     cidr = "0.0.0.0/0"
   }

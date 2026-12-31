@@ -4,3 +4,6 @@ class A:
 
     def raw(self, q):
         return db(q)
+
+    def y(self):
+        return 2

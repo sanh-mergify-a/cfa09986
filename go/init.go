@@ -1,6 +1,10 @@
 package p
 
 func init() {
+	b()
+}
+
+func init() {
 	a()
 }
 
